@@ -35,11 +35,18 @@ Specialization: **Internet of Things, Cybersecurity and Blockchain Technology**
 
 These icons reflect tools and technologies present in my public code and development work; they are not a claim of expertise in every area.
 
+**Languages & web basics**
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,ts,html,css" height="48" alt="Java, JavaScript, TypeScript, HTML, CSS" />
-  <br />
+</p>
+
+**Frontend, backend & databases**
+<p>
   <img src="https://skillicons.dev/icons?i=spring,react,postgres,mysql,redis,docker" height="48" alt="Spring Boot, React, PostgreSQL, MySQL, Redis, Docker" />
-  <br />
+</p>
+
+**Development & deployment tools**
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel" height="48" alt="Git, GitHub, Visual Studio Code, Linux, Vercel" />
 </p>
 
@@ -50,13 +57,23 @@ These icons reflect tools and technologies present in my public code and develop
   **Programming & foundations**<br />
   Python · C · SQL · Data structures and algorithms in Java · Object-oriented programming · Operating systems · Networks · Database systems
 
-  **AI & data**<br />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,numpy,pandas" height="42" alt="PyTorch, TensorFlow, OpenCV, NumPy, Pandas" />
+  **AI & machine learning**<br />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" height="42" alt="PyTorch, TensorFlow, OpenCV" />
   <br />
-  Machine learning · Deep learning · Computer vision · CNNs · Model training and evaluation · Data visualization
+  Artificial intelligence · Machine learning · Deep learning · Computer vision · CNNs · Model training and evaluation
+
+  **Data analysis & visualization**<br />
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" height="42" alt="NumPy, Pandas, Matplotlib" />
+  <br />
+  Data preprocessing · Visualization
 
   **Web, systems & devices**<br />
   Flask · REST APIs · Authentication and authorization · Raspberry Pi · Sensor integration · Embedded systems · Edge computing
+
+  **Internet of Things**<br />
+  <img src="https://skillicons.dev/icons?i=raspberrypi" height="42" alt="Raspberry Pi" />
+  <br />
+  Hardware/software integration · Industrial IoT · Edge computing
 
   **Next up**<br />
   Backend engineering · System design · Cloud and DevOps fundamentals · Secure application development · Advanced problem-solving · Open-source development
