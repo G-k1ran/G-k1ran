@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Kiran — software, systems, and emerging technology</title>
+  <desc id="desc">A midnight blue developer banner with cyan and violet circuit paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D18"/><stop offset=".58" stop-color="#101A2B"/><stop offset="1" stop-color="#17132B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="130" y1="80" x2="870" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58E1FF"/><stop offset="1" stop-color="#9B8CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 215 -460 0 900 0)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#657BFF" stop-opacity=".24"/><stop offset="1" stop-color="#657BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" stroke="#9EB8D8" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="350" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="350" rx="24" fill="url(#grid)"/>
+  <path d="M0 286h195l42-42h125m838-139h-130l-38 38h-112" stroke="url(#accent)" stroke-opacity=".46" stroke-width="2"/>
+  <path d="M0 305h138l26-26h146m890-154h-70l-30 30h-89" stroke="#58E1FF" stroke-opacity=".24"/>
+  <circle cx="362" cy="244" r="4" fill="#58E1FF"/><circle cx="758" cy="143" r="4" fill="#A99BFF"/>
+  <circle cx="1070" cy="114" r="6" fill="#58E1FF" fill-opacity=".8"/>
+  <circle cx="1070" cy="114" r="15" stroke="#58E1FF" stroke-opacity=".25"/>
+  <text x="82" y="99" fill="#77DFF5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="4">GUNTUPALLI KIRAN  /  DEVELOPER PROFILE</text>
+  <text x="78" y="204" fill="#F2F7FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-3">Hey, I’m Kiran</text>
+  <rect x="83" y="234" width="54" height="3" rx="2" fill="url(#accent)"/>
+  <text x="83" y="275" fill="#B9C8DC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="1">SOFTWARE  ·  SYSTEMS  ·  EMERGING TECH</text>
+  <text x="83" y="316" fill="#7C8CA4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">CSE @ CBIT  ·  HYDERABAD, INDIA</text>
+</svg>
